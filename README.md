@@ -123,3 +123,19 @@ For real deployment, run supplied agent code in a separately hardened evaluator 
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["TrajectoryForge"]
+    root --> n0["trajectoryforge/ (7 files): Project file"]
+    root --> n1[".github/ (1 files): GitHub Actions workflows"]
+    root --> n2["examples/ (1 files): Example inputs"]
+    root --> n3["tests/ (1 files): Automated tests"]
+    root --> n4[".dockerignore: Project file"]
+    root --> n5["Dockerfile: Container image definition"]
+    root --> ci[".github Workflows (CI)"]
+```
